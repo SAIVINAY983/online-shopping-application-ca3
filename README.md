@@ -23,3 +23,20 @@ The objective of this project is to develop an online shopping application where
 
 ## Project Description
 This application provides a convenient platform for customers to purchase products online.
+
+
+## User Registration Module
+
+The User Registration module allows new customers to create an account.
+
+### Features
+1. User Name
+2. Email Address
+3. Mobile Number
+4. Password
+5. Confirm Password
+6. Form Validation
+7. Secure Account Creation
+
+### Objective
+To allow customers to register and access the online shopping application securely.
